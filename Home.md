@@ -1,1 +1,1 @@
-# # Welcome to the jocote wiki!
+# Welcome to the jocote wiki!
