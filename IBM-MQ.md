@@ -11,7 +11,7 @@ https://www.ibm.com/support/knowledgecenter/SSFKSJ_7.5.0/com.ibm.mq.pro.doc/q004
 https://www.ibm.com/support/knowledgecenter/SSFKSJ_7.5.0/com.ibm.mq.pro.doc/q004400_.htm
 
 Create Queue Manager:
-crtmqm QM1
-strmqm QM1
-runmqsc QM1
+* crtmqm QM1
+* strmqm QM1
+* runmqsc QM1
 
